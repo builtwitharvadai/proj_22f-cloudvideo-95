@@ -1,0 +1,28 @@
+{
+  "files_created": [
+    ".python-version",
+    "pyproject.toml"
+  ],
+  "files_modified": [
+    ".gitignore",
+    "README.md"
+  ],
+  "decisions": [
+    {
+      "what": "Rewrote .gitignore with the exact patterns listed in the spec while keeping the existing arvad_task_files/ exclusion.",
+      "why": "The pre-existing .gitignore was missing several required patterns (.env.local, .ruff_cache as canonical entry, node_modules/, .idea/, .vscode/, *.swp, *.swo, .DS_Store) called out by the specification."
+    },
+    {
+      "what": "Used Poetry's classic [tool.poetry] table layout in pyproject.toml.",
+      "why": "Specification explicitly requested [tool.poetry], [tool.poetry.dependencies], and [tool.poetry.group.dev.dependencies] sections."
+    },
+    {
+      "what": "Wrote README.md as a single rewrite with all required sections (title, description, Tech Stack, Prerequisites, Setup Instructions, Development, Architecture Overview).",
+      "why": "The prior README was a one-line stub; the specification required a comprehensive document, so a full rewrite is the cleanest modify."
+    }
+  ],
+  "tools_used": [
+    "Read",
+    "Write"
+  ]
+}
